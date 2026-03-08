@@ -1,0 +1,12 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<SelectDialog id="idSelectDialogVtweg"
+			  title="Select Distribution Channel"
+			  items="{/DistChanSet}"
+              search="onDistChannelSetSelectDialogSearch"
+              confirm="onDistChannelSetSelectDialogConfirm">
+    <StandardListItem id="idDistChannelItem" title="{Vtweg}" description="{Vtext}"></StandardListItem>
+</SelectDialog>
+</c:FragmentDefinition>

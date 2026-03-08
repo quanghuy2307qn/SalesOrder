@@ -1,0 +1,12 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<SelectDialog id="idSelectDialogVkorg"
+                title="Select Sales Organization"
+                items="{/SalesOrgSet}"
+                search="onSalesOrgSetSelectDialogSearch"
+                confirm="onSalesOrgSetSelectDialogConfirm">
+        <StandardListItem id="idSalesOrgItem" title="{Vkorg}" description="{Vtext}"></StandardListItem>
+</SelectDialog>
+</c:FragmentDefinition>

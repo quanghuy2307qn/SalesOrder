@@ -1,0 +1,13 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<SelectDialog id="idSelectDialogMatnr"
+              title="Select Material"
+              items="{/MaterialSet}"
+              search="onMaterialSetSelectDialogSearch"
+              confirm="onMaterialSetSelectDialogConfirm">
+    <StandardListItem id="idMaterialItem" title="{Matnr}" description="{Maktg}"></StandardListItem>
+                
+</SelectDialog>
+</c:FragmentDefinition>

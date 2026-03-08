@@ -1,0 +1,136 @@
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "salesorderapp",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.17.3",
+      "toolsId": "99df5afe-f32f-46c7-85b2-3b51aa1b9510"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/sap/opu/odata/sap/Z_SALESORDER_ODATA_SRV/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.120.32",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "salesorderapp.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "salesorderapp.view",
+        "async": true,
+        "viewPath": "salesorderapp.view"
+      },
+      "routes": [
+        {
+          "name": "Routesalesorder",
+          "pattern": ":?query:",
+          "target": [
+            "Targetsalesorder"
+          ]
+        },
+        {
+          "name":"Routesalesorderdetail",
+          "pattern": "SalesOrder/{Vbeln}",
+          "target": [
+             "TargetSalesorderdetail"
+          ]
+        },
+        {
+          "name":"Routecreatesalesorder",
+          "pattern": "CreateSalesOrder",
+          "target": [
+             "TargetCreatesalesorder"
+          ]
+        }
+      ],
+      "targets": {
+        "Targetsalesorder": {
+          "id": "salesorder",
+          "name": "salesorder"
+        },
+        "TargetSalesorderdetail": {
+          "id": "salesorderdetail",
+          "name": "salesorderdetail"
+        },
+        "TargetCreatesalesorder": {
+          "id": "createsalesorder",
+          "name": "createsalesorder"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "salesorderapp.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

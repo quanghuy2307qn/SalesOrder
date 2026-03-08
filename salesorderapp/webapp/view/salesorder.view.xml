@@ -1,0 +1,41 @@
+<mvc:View controllerName="salesorderapp.controller.salesorder"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <headerContent>
+            <Button id="idCreateSalesOrderButton" text="Create Sales Order" press="onCreateSalesOrderPress"></Button>
+        </headerContent>
+        <content>
+            <HBox id="idHBox">
+                <Input id="idStatusInput" placeholder="Enter Status" width="200px"></Input>
+                <Button id="idSearchButton" press="onSearchButtonPress" text="Search" class="sapUiSmallMarginBegin"></Button>
+            </HBox>
+            <Table id="idSalesOrderHeaderSetTable" items="{/SalesOrderHeaderSet}" itemPress="onSalesOrderHeaderSetTableItemPress">
+                <columns>
+                    <Column id="idSalesOrderIDColumn">
+                        <Text id="idSalesOrderIDText" text="Sales Order ID"></Text>
+                    </Column>
+                    <Column id="idCustomerIDColumn">
+                        <Text id="idCustomerIDText" text="Customer ID "></Text>
+                    </Column>
+                    <Column id="idCustomerNameColumn" >
+                        <Text id="idCustomerNameText" text="Customer Name"></Text>
+                    </Column>
+                    <Column id="idStatusColumn">
+                        <Text id="idStatusText" text="Status"></Text>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem id="idColumnListItem" type="Navigation">
+                        <cells>
+                            <Text id="idSalesOrderIDCellText" text="{Vbeln}"></Text>
+                            <Text id="idCustomerIDCellText" text="{Kunnr}"></Text>
+                            <Text id="idCustomerNameCellText" text="{NameOrg1}"></Text>
+                            <Text id="idStatusCellText" text="{Gbstk}"></Text>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

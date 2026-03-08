@@ -1,0 +1,12 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<SelectDialog id="idSelectDialogAuart"
+			  title="Select Sales Order Type"
+			  items="{/DocTypeSet}"
+              search="onDocTypeSetSelectDialogSearch"
+              confirm="onDocTypeSetSelectDialogConfirm">
+    <StandardListItem id="idSalesDocTypeItem" title="{Auart}" description="{Bezei}"></StandardListItem>
+</SelectDialog>
+</c:FragmentDefinition>

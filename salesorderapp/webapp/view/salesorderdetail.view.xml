@@ -1,0 +1,41 @@
+<mvc:View
+	controllerName="salesorderapp.controller.salesorderdetail"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	displayBlock="true"
+	height="100%"
+	busyIndicatorDelay="0"
+>
+<Page id="idPage" text="{Vbeln}" showNavButton="true" navButtonPress="onNavBack">
+    <content>
+        <VBox id="idSalesOrderDetailVBox" class="sapUiSmallMargin">
+            <Label id="idSalesOrderIDLabel" text="Sales Order ID"></Label>
+            <Text id="idSalesOrderIDText" text="{Vbeln}"></Text>
+
+            <Label id="idCustomerLabel" text="Customer"/>
+            <Text id="idCustomerDetailText" text="{Kunnr}"/>
+
+            <Label id="idCustomerNameLabel" text="Customer Name"/>
+            <Text id="idCustomerNameDetailText" text="{NameOrg1}"/>
+
+            <Label id="idDocumentDateLabel" text="Document Date"/>
+            <Text id="idDocumentDateText" text="{Audat}"/>
+               
+            <Label id="idCurrencyLabel" text="Currency"/>
+            <Text id="idCurrencyText" text="{Waerk}"/>
+
+            <Label id="idTotalValueLabel" text="Total Value"/>
+            <Text id="idTotalValueText" text="{NetwrAk}"/>
+
+            <Label id="idNetValueLabel" text="Net Value"/>
+            <Text id="idNetValueText" text="{NetwrAp}"/>
+
+            <Label id="idConditionValueLabel" text="Condition Value"/>
+            <Text id="idConditionValueText" text="{Kwert}"/>
+
+            <Label id="idOverallStatusLabel" text="Overall Status"/>
+            <Text id="idOverallStatusText" text="{Gbstk}"/>
+        </VBox>
+    </content>
+</Page>
+</mvc:View>

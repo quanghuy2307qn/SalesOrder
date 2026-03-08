@@ -1,0 +1,60 @@
+<mvc:View
+	controllerName="salesorderapp.controller.createsalesorder"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	
+	displayBlock="true"
+	height="100%"
+	busyIndicatorDelay="0"
+>
+<Page id="idCreateSalesOrderPage" title="Create Sales Order" showNavButton="true" navButtonPress="onNavBack">
+  <VBox id="idVBox" class="sapUiSmallMargin">
+	<!-- Auart -->
+	<HBox id="idAuartHBox" alignItems="Center">
+	<Label id="idAuartLabel" text=" SalesOrder Type" width="150px"></Label>
+    <Input id="idAuartInput" placeholder="Select Order Type" 
+			width="200px" showValueHelp="true" 
+			valueHelpRequest="onValueHelpRequestAuart"></Input>
+	</HBox>
+
+	<!-- VTWEG -->
+	<HBox id="idVtwegHBox" alignItems="Center" class="sapUiSmallMarginTop">
+	<Label id="idVtwegLabel" text="Distribution Channel" width="150px"></Label>
+    <Input id="idVtwegInput" placeholder="Select Distribution Channel" 
+			width="200px" showValueHelp="true" 
+			valueHelpRequest="onValueHelpRequestVtweg"></Input>
+	</HBox>
+
+	<!-- VKORG -->
+	<HBox id="idVkorgHBox" alignItems="Center" class="sapUiSmallMarginTop">
+	<Label id="idVkorgLabel" text="Sales Organization" width="150px"></Label>
+    <Input id="idVkorgInput" placeholder="Select Sales Organization" 
+			width="200px" showValueHelp="true" 
+			valueHelpRequest="onValueHelpRequestVkorg"></Input>
+	</HBox>
+
+	<!-- SPART -->
+	<HBox id="idSpartHBox" alignItems="Center" class="sapUiSmallMarginTop">
+	<Label id="idSpartLabel" text="Division" width="150px"></Label>
+    <Input id="idSpartInput" placeholder="Select Division" 
+			width="200px" showValueHelp="true" 
+			valueHelpRequest="onValueHelpRequestSpart"></Input>
+	</HBox>
+
+	<!-- PARTNER -->
+	<HBox id="idCustomerHBox" alignItems="Center" class="sapUiSmallMarginTop">
+	<Label id="idCustomerLabel" text="Customer" width="150px"></Label>
+	<Input id="idCustomerInput" placeholder="Select Customer" 
+			width="200px" showValueHelp="true" 
+			valueHelpRequest="onValueHelpRequestCustomer"></Input>
+	</HBox>
+	<!-- MATNR -->
+	<HBox id="idMaterialHBox" alignItems="Center" class="sapUiSmallMarginTop">
+	<Label id="idMaterialLabel" text="Material" width="150px"></Label>
+	<Input id="idMaterialInput" placeholder="Select Material" 
+			width="200px" showValueHelp="true" 
+			valueHelpRequest="onValueHelpRequestMaterial"></Input>	
+	</HBox>
+  </VBox>
+</Page>
+</mvc:View>

@@ -1,0 +1,12 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<SelectDialog id="idSelectDialogSpart"
+			  title="Select Division"
+			  items="{/DivisionSet}"
+			  search="onDivisionSetSelectDialogSearch"
+			  confirm="onDivisionSetSelectDialogConfirm">
+	<StandardListItem id="idDivisionItem" title="{Spart}" description="{Vtext}"></StandardListItem>
+</SelectDialog>
+</c:FragmentDefinition>

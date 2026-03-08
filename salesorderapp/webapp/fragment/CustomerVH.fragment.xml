@@ -1,0 +1,12 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<SelectDialog id="idSelectDialogCustomer"
+			  title="Select Customer"
+			  items="{/CustomerSet}"
+			  search="onCustomerSetSelectDialogSearch"
+			  confirm="onCustomerSetSelectDialogConfirm">
+	<StandardListItem id="idCustomerItem" title="{Partner}" description="{McName1}"></StandardListItem>
+</SelectDialog>
+</c:FragmentDefinition>
